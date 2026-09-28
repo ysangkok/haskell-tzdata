@@ -2,7 +2,7 @@
 
 set -e
 
-VER=2026c
+VER=2026d
 
 base=$(dirname $(readlink -f $0))
 cd $base
